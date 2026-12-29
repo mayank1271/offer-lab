@@ -1,0 +1,50 @@
+[
+ {
+  "id": "C1",
+  "interests": [
+   "eating out on weekends",
+   "restaurants"
+  ],
+  "marketing_consent": true
+ },
+ {
+  "id": "C2",
+  "interests": [
+   "flights",
+   "travel"
+  ],
+  "marketing_consent": true
+ },
+ {
+  "id": "C3",
+  "interests": [
+   "supermarket shopping",
+   "cooking at home"
+  ],
+  "marketing_consent": true
+ },
+ {
+  "id": "C4",
+  "interests": [
+   "online courses",
+   "learning"
+  ],
+  "marketing_consent": true
+ },
+ {
+  "id": "C5",
+  "interests": [
+   "gym",
+   "fitness"
+  ],
+  "marketing_consent": true
+ },
+ {
+  "id": "C6",
+  "interests": [
+   "movies",
+   "music streaming"
+  ],
+  "marketing_consent": false
+ }
+]

@@ -1,0 +1,6 @@
+.env
+.history/
+__pycache__/
+.pytest_cache/
+.venv/
+results/details.json

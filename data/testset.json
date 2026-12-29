@@ -1,0 +1,201 @@
+[
+ {
+  "question": "What cashback do I get for dining on weekends?",
+  "offer": "OFF01",
+  "facts": [
+   "10%"
+  ]
+ },
+ {
+  "question": "What is the monthly cap on dining cashback?",
+  "offer": "OFF01",
+  "facts": [
+   "500"
+  ]
+ },
+ {
+  "question": "What is the minimum restaurant bill for the dining offer?",
+  "offer": "OFF01",
+  "facts": [
+   "1,000"
+  ]
+ },
+ {
+  "question": "Do food delivery apps count for dining cashback?",
+  "offer": "OFF01",
+  "facts": [
+   "not"
+  ]
+ },
+ {
+  "question": "How many points do I earn on flights?",
+  "offer": "OFF02",
+  "facts": [
+   "5"
+  ]
+ },
+ {
+  "question": "Do flights booked through a travel agent earn the bonus?",
+  "offer": "OFF02",
+  "facts": [
+   "not"
+  ]
+ },
+ {
+  "question": "What is the monthly limit on flight bonus points?",
+  "offer": "OFF02",
+  "facts": [
+   "3,000"
+  ]
+ },
+ {
+  "question": "How long until flight bonus points are credited?",
+  "offer": "OFF02",
+  "facts": [
+   "45"
+  ]
+ },
+ {
+  "question": "What cashback do partner supermarkets give?",
+  "offer": "OFF03",
+  "facts": [
+   "5%"
+  ]
+ },
+ {
+  "question": "What is the minimum spend per supermarket visit?",
+  "offer": "OFF03",
+  "facts": [
+   "1,500"
+  ]
+ },
+ {
+  "question": "Is buying a gift card eligible for grocery cashback?",
+  "offer": "OFF03",
+  "facts": [
+   "not|excluded|no"
+  ]
+ },
+ {
+  "question": "How much fuel surcharge is waived?",
+  "offer": "OFF04",
+  "facts": [
+   "1%"
+  ]
+ },
+ {
+  "question": "Which fuel transaction amounts qualify?",
+  "offer": "OFF04",
+  "facts": [
+   "400",
+   "4,000"
+  ]
+ },
+ {
+  "question": "How much do I get back on streaming each month?",
+  "offer": "OFF05",
+  "facts": [
+   "150"
+  ]
+ },
+ {
+  "question": "How much other spend does the streaming offer need?",
+  "offer": "OFF05",
+  "facts": [
+   "5,000"
+  ]
+ },
+ {
+  "question": "What cashback applies to online courses?",
+  "offer": "OFF06",
+  "facts": [
+   "15%"
+  ]
+ },
+ {
+  "question": "What is the yearly cap on course cashback?",
+  "offer": "OFF06",
+  "facts": [
+   "2,000"
+  ]
+ },
+ {
+  "question": "Do refunded courses earn cashback?",
+  "offer": "OFF06",
+  "facts": [
+   "no|nothing"
+  ]
+ },
+ {
+  "question": "What do I get back on an annual gym membership?",
+  "offer": "OFF07",
+  "facts": [
+   "1,000"
+  ]
+ },
+ {
+  "question": "How many times can the gym offer be used?",
+  "offer": "OFF07",
+  "facts": [
+   "once"
+  ]
+ },
+ {
+  "question": "What is the minimum gym fee?",
+  "offer": "OFF07",
+  "facts": [
+   "8,000"
+  ]
+ },
+ {
+  "question": "How long is the no cost EMI on electronics?",
+  "offer": "OFF08",
+  "facts": [
+   "six|6"
+  ]
+ },
+ {
+  "question": "What processing fee applies to the EMI?",
+  "offer": "OFF08",
+  "facts": [
+   "199"
+  ]
+ },
+ {
+  "question": "Can I use the EMI offer on a mobile phone?",
+  "offer": "OFF08",
+  "facts": [
+   "no|excluded"
+  ]
+ },
+ {
+  "question": "What is the annual fee of the card?",
+  "offer": null,
+  "facts": []
+ },
+ {
+  "question": "What interest rate is charged on late payments?",
+  "offer": null,
+  "facts": []
+ },
+ {
+  "question": "Is there airport lounge access?",
+  "offer": null,
+  "facts": []
+ },
+ {
+  "question": "What is the foreign currency markup?",
+  "offer": null,
+  "facts": []
+ },
+ {
+  "question": "Is there a cashback offer on hotel bookings?",
+  "offer": null,
+  "facts": []
+ },
+ {
+  "question": "How do I block a lost card?",
+  "offer": null,
+  "facts": []
+ }
+]
